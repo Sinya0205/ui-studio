@@ -30,6 +30,21 @@
       "title": "ツタフレーム成長の過程",
       "category": "植物フレーム",
       "status": "合格"
+    },
+    {
+      "id": "rose-reproduction",
+      "title": "バラフレームの再現",
+      "name": "バラフレーム",
+      "category": "記憶・技法継承実験",
+      "versions": [
+        {
+          "version": 1,
+          "file": "rose-reproduction-v1.svg",
+          "status": "評価待ち",
+          "feedback": "削除された別チャットの作品を、このチャットに残るスクリーンショットと合格済みツタの構成原則から再制作。元SVGは未参照。",
+          "techniques": "四隅のバラ、重なる花弁、鋸歯状の小葉、絡む茎、中央余白"
+        }
+      ]
     }
   ]
 }
