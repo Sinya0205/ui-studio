@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "description": "Reusable UI assets for GPT and UI STUDIO",
+  "assets": [],
+  "schema": {
+    "id": "unique slug",
+    "name": "display name",
+    "category": "frame/background/button/card/wheel/glow/font/icon/motion",
+    "source": "source URL or original",
+    "license": "license identifier",
+    "notes": "implementation and reuse instructions",
+    "svg": "optional SVG source",
+    "css": "optional CSS source"
+  }
+}
