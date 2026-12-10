@@ -91,6 +91,21 @@
         }
       ],
       "status": "合格"
+    },
+    {
+      "id": "banana-button-001",
+      "name": "バナナボタン",
+      "title": "バナナボタン — 黄色 on 黄色",
+      "category": "ボタン・森林",
+      "versions": [
+        {
+          "version": 1,
+          "file": "banana-button-001-v1.svg",
+          "status": "講評待ち",
+          "feedback": "中央にバナナ、黄色の背景、薄いドロップシャドウ。装飾を増やさず同系色で構成。",
+          "techniques": "同系色の明度差、浅い影、単純なシルエット、中央配置"
+        }
+      ]
     }
   ]
 }
