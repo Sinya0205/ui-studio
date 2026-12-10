@@ -115,9 +115,16 @@
         {
           "version": 3,
           "file": "banana-button-001-v3.svg",
-          "status": "講評待ち",
-          "feedback": "参考イラストを観察し、左右非対称の果実、細い柄、先端への絞り、長手方向の稜線を独自のパスで再構成。単色と薄い影は維持。参考：https://freesvg.org/curved-yellow-banana および https://infyicon.com/free-icon/banana_6097",
+          "status": "★★★☆☆",
+          "feedback": "参考イラストを観察し、左右非対称の果実、細い柄、先端への絞り、長手方向の稜線を独自のパスで再構成。単色と薄い影は維持。参考：https://freesvg.org/curved-yellow-banana および https://infyicon.com/free-icon/banana_6097 講評：どう考えても、膨らみ方が不自然。このイラストであれば、右下が膨らむのでは？ヘタと実の区別が曖昧。バナナという果物を正確に認識出来てません。",
           "techniques": "形態観察、非対称シルエット、柄と果実の連続性、長手方向の稜線"
+        },
+        {
+          "version": 4,
+          "file": "banana-button-001-v4.svg",
+          "status": "講評待ち",
+          "feedback": "右下に果実の量感を移し、左上の細い柄から果実への移行を明確化。配色と平面タッチは維持。",
+          "techniques": "非対称な量感、柄と果実の形態差、稜線の追従"
         }
       ]
     }
