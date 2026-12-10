@@ -108,9 +108,16 @@
         {
           "version": 2,
           "file": "banana-button-001-v2.svg",
-          "status": "講評待ち",
-          "feedback": "本体を単色に変更。特徴的な筋と茶色のヘタのみ、イラスト全体に薄い影。",
+          "status": "★★★☆☆",
+          "feedback": "本体を単色に変更。特徴的な筋と茶色のヘタのみ、イラスト全体に薄い影。 講評：タッチは良くなったが、普通にバナナの絵が下手。バナナイラストで検索して、普通にバナナの絵を学んで。",
           "techniques": "平面色面、特徴線、イラスト全体の浅いドロップシャドウ"
+        },
+        {
+          "version": 3,
+          "file": "banana-button-001-v3.svg",
+          "status": "講評待ち",
+          "feedback": "参考イラストを観察し、左右非対称の果実、細い柄、先端への絞り、長手方向の稜線を独自のパスで再構成。単色と薄い影は維持。参考：https://freesvg.org/curved-yellow-banana および https://infyicon.com/free-icon/banana_6097",
+          "techniques": "形態観察、非対称シルエット、柄と果実の連続性、長手方向の稜線"
         }
       ]
     }
